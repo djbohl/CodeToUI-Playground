@@ -28,7 +28,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "serve-static": "^1.16.2",
-    "ws": "^8.18.0"
+    "ws": "^8.23.2"
   },
   "optionalDependencies": {
     "gifenc": "^1.0.3",
